@@ -30,7 +30,7 @@ jobs:
       # Audit the dependencies that actually ship in the bundle. --omit=dev
       # scopes this to production deps: a vuln in build/test tooling (eslint,
       # stryker, vite-node) never reaches a user's browser, so gating on it
-      # would only produce un-actionable red. Dependabot keeps dev deps current.
+      # would only produce un-actionable red. Dependencies are bumped by hand.
       - name: Audit production dependencies
         run: npm audit --omit=dev --audit-level=moderate
       - name: Lint
